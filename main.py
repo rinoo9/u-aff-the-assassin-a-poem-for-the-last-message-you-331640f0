@@ -4,14 +4,14 @@ A poem for the last message you never sent.
 """
 import os
 
-POEM = """I wrote it at 2 a.m., every word exactly right —
-the apology, the joke, the part where I explain the fight.
-Then I read it back, and heard it through your ears,
-and suddenly the truth sounded like the start of three more years
-of the same old argument in a brand-new shirt.
-So I deleted the whole thing. Some messages only hurt
-when they're sent. Unsent, it's just a poem in my head —
-the last message I never sent, and the kindest thing I never said."""
+POEM = """Drafts folder, one entry, no subject line:
+three words I typed on the last train home —
+I forgive you — then watched the signal die
+between stations, and let the tunnel decide.
+Funny: the train arrived. The message didn't.
+Some words are doors; this one was a wall
+I chose not to build. The unsent stayed unsent,
+and the silence, for once, said it well."""
 
 MAX_CHARS = 1000
 
